@@ -1,0 +1,37 @@
+Los lenguajes disponibles por la plataforma son los siguientes
+
+* Árabe	ar
+* Búlgaro	bg
+* Catalán	ca
+* Checo	cs
+* Alemán	de
+* Danés	dk
+* Griego	el
+* Inglés	en
+* Español	es
+* Estonio	et
+* Persa	fa
+* Finés	fi
+* Francés	fr
+* Hebreo	he
+* Hindú	hi
+* Húngaro	hu
+* Indonesio	id
+* Italiano	it
+* Japonés	ja
+* Koreano	ko
+* Lituano	lt
+* Letón	lv
+* Malayo	ms
+* Holandés	nl
+* Noruego	no
+* Polaco	pl
+* Portugués	pt
+* Rumano	ro
+* Ruso	ru
+* Eslovaco	sk
+* Esloveno	sl
+* Sueco	sv
+* Tailandés	th
+* Turco	tr
+* Chino	zh
