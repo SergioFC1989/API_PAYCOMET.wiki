@@ -1,5 +1,3 @@
-# CÓDIGO DE ERRORES
-
 * 0	Sin error
 * 1	Error
 * 100	Tarjeta caducada
