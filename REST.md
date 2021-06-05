@@ -1,0 +1,1 @@
+Aquí dejo el [enlace](https://docs.paycomet.com/es/integracion/rest-docs) oficial de las integraciones REST.
