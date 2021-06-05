@@ -28,3 +28,6 @@
 # ANEXO II - ESTADOS DE DOCUMENTO
 * 2	En revisión
 * 3	Verificado
+
+# ANEXO III - TIPOS DE OPERACIONES
+Aquí dejo el [enlace](https://docs.paycomet.com/es/otras-integraciones/sepa) del tipo de operaciones SEPA y sus nomenclaturas 
